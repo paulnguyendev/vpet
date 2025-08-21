@@ -1,0 +1,44 @@
+RELISED BY DADE ----- 21.09.2006
+
+vPet Engine V2.1 Installation Guide
+
+Firstly, you should make sure your computer or hosting company support php 4.0 upper and MySQL
+
+This script is not designed for sub directory installation
+E.G. You can run the script under the top domain "http://www.yourpetgamedomain.com"
+E.G. You can NOT run the script under sub directory "http://www.yourpetgamedomain.com/subdomain"
+
+#1 Create a database, database user and password within your hosting control panel.
+
+#2 Unzip the vpetengine.v.2.1.zip, there are 2 folders "Script" and "Pic"
+
+#3 Run file petgame.sql in the phpMyAdmin to install the Database.
+99% of the hosting companies have it included within YOUR CONTROL PANEL>>MYSQL CONTROL PANEL
+
+#4 In folder "Script", open the config.inc.php, change the following infos to your server infos:
+
+$db_server = "local";
+$db_name = "dbname";
+$db_username = "dbuser";
+$db_password = "dbuserpassword";
+$rootPath    = "http://www.yourdomain.com";
+$websiteURL  = "http://www.yourdomain.com";
+$websiteURL2 = "http://yourdomain.com";
+$webmasterEmail = "contact@yourdomain.com";
+
+#5 Upload all files within the folder "Script" to your host
+
+#6 Go to http://www.yourdomain.com and login as username:admin / password:admin
+There are tons of configurable items within the admin panel. Feel free to add your desired vPets/Shops/Items/Enemies
+You may need some pictures when create new items, vPets, etc. Don't worry, we have already prepared them for you, you can find them from the folder "Pic".
+
+#7 Tell your friends/promote your site http://www.yourpetgamedomain.com
+
+ENJOY !!
+
+===================================================
+
+CUSTOMIZE YOUR OWN TERMS/RULES/PRIVACY
+Please use notepad/php editor to edit "tos.php" and "privacy.php"
+
+RELISED BY DADE ----- 21.09.2006
